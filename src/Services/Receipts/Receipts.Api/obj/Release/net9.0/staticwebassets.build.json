@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "1wQCutaNmLZPQf0LHt/4Hz2G8iTKmbvtZa1BKVJyAk0=",
+  "Source": "Receipts.Api",
+  "BasePath": "_content/Receipts.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

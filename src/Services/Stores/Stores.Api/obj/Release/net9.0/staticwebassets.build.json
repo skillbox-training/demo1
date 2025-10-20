@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "59ZyBLPwhdO5bgoS2q1pl3lTnlRs0SzaSjVEFvpZIwo=",
+  "Source": "Stores.Api",
+  "BasePath": "_content/Stores.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

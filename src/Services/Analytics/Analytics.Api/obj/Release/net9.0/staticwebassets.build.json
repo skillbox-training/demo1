@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "RYWC/4yQsZKD7bXTm4OU5BxCz2Knet0FUqcEXXiE0cs=",
+  "Source": "Analytics.Api",
+  "BasePath": "_content/Analytics.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
