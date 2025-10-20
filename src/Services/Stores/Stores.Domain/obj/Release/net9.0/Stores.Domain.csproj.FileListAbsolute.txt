@@ -1,0 +1,16 @@
+/workspace/src/Services/Stores/Stores.Domain/obj/Release/net9.0/Stores.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/workspace/src/Services/Stores/Stores.Domain/obj/Release/net9.0/Stores.Domain.AssemblyInfoInputs.cache
+/workspace/src/Services/Stores/Stores.Domain/obj/Release/net9.0/Stores.Domain.AssemblyInfo.cs
+/workspace/src/Services/Stores/Stores.Domain/obj/Release/net9.0/Stores.Domain.csproj.CoreCompileInputs.cache
+/workspace/src/Services/Stores/Stores.Domain/obj/Release/net9.0/Stores.Domain.sourcelink.json
+/workspace/src/Services/Stores/Stores.Domain/bin/Release/net9.0/Stores.Domain.deps.json
+/workspace/src/Services/Stores/Stores.Domain/bin/Release/net9.0/Stores.Domain.dll
+/workspace/src/Services/Stores/Stores.Domain/bin/Release/net9.0/Stores.Domain.pdb
+/workspace/src/Services/Stores/Stores.Domain/bin/Release/net9.0/BuildingBlocks.SharedKernel.dll
+/workspace/src/Services/Stores/Stores.Domain/bin/Release/net9.0/BuildingBlocks.SharedKernel.pdb
+/workspace/src/Services/Stores/Stores.Domain/obj/Release/net9.0/Stores.Domain.csproj.AssemblyReference.cache
+/workspace/src/Services/Stores/Stores.Domain/obj/Release/net9.0/Stores.D.DEA2FF9D.Up2Date
+/workspace/src/Services/Stores/Stores.Domain/obj/Release/net9.0/Stores.Domain.dll
+/workspace/src/Services/Stores/Stores.Domain/obj/Release/net9.0/refint/Stores.Domain.dll
+/workspace/src/Services/Stores/Stores.Domain/obj/Release/net9.0/Stores.Domain.pdb
+/workspace/src/Services/Stores/Stores.Domain/obj/Release/net9.0/ref/Stores.Domain.dll

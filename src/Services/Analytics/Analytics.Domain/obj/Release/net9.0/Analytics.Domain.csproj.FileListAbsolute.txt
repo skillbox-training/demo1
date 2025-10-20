@@ -1,0 +1,12 @@
+/workspace/src/Services/Analytics/Analytics.Domain/bin/Release/net9.0/Analytics.Domain.deps.json
+/workspace/src/Services/Analytics/Analytics.Domain/bin/Release/net9.0/Analytics.Domain.dll
+/workspace/src/Services/Analytics/Analytics.Domain/bin/Release/net9.0/Analytics.Domain.pdb
+/workspace/src/Services/Analytics/Analytics.Domain/obj/Release/net9.0/Analytics.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/workspace/src/Services/Analytics/Analytics.Domain/obj/Release/net9.0/Analytics.Domain.AssemblyInfoInputs.cache
+/workspace/src/Services/Analytics/Analytics.Domain/obj/Release/net9.0/Analytics.Domain.AssemblyInfo.cs
+/workspace/src/Services/Analytics/Analytics.Domain/obj/Release/net9.0/Analytics.Domain.csproj.CoreCompileInputs.cache
+/workspace/src/Services/Analytics/Analytics.Domain/obj/Release/net9.0/Analytics.Domain.sourcelink.json
+/workspace/src/Services/Analytics/Analytics.Domain/obj/Release/net9.0/Analytics.Domain.dll
+/workspace/src/Services/Analytics/Analytics.Domain/obj/Release/net9.0/refint/Analytics.Domain.dll
+/workspace/src/Services/Analytics/Analytics.Domain/obj/Release/net9.0/Analytics.Domain.pdb
+/workspace/src/Services/Analytics/Analytics.Domain/obj/Release/net9.0/ref/Analytics.Domain.dll

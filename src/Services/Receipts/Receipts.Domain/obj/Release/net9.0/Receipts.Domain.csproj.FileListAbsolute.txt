@@ -1,0 +1,16 @@
+/workspace/src/Services/Receipts/Receipts.Domain/obj/Release/net9.0/Receipts.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/workspace/src/Services/Receipts/Receipts.Domain/obj/Release/net9.0/Receipts.Domain.AssemblyInfoInputs.cache
+/workspace/src/Services/Receipts/Receipts.Domain/obj/Release/net9.0/Receipts.Domain.AssemblyInfo.cs
+/workspace/src/Services/Receipts/Receipts.Domain/obj/Release/net9.0/Receipts.Domain.csproj.CoreCompileInputs.cache
+/workspace/src/Services/Receipts/Receipts.Domain/obj/Release/net9.0/Receipts.Domain.sourcelink.json
+/workspace/src/Services/Receipts/Receipts.Domain/bin/Release/net9.0/Receipts.Domain.deps.json
+/workspace/src/Services/Receipts/Receipts.Domain/bin/Release/net9.0/Receipts.Domain.dll
+/workspace/src/Services/Receipts/Receipts.Domain/bin/Release/net9.0/Receipts.Domain.pdb
+/workspace/src/Services/Receipts/Receipts.Domain/bin/Release/net9.0/BuildingBlocks.SharedKernel.dll
+/workspace/src/Services/Receipts/Receipts.Domain/bin/Release/net9.0/BuildingBlocks.SharedKernel.pdb
+/workspace/src/Services/Receipts/Receipts.Domain/obj/Release/net9.0/Receipts.Domain.csproj.AssemblyReference.cache
+/workspace/src/Services/Receipts/Receipts.Domain/obj/Release/net9.0/Receipts.9F570BA7.Up2Date
+/workspace/src/Services/Receipts/Receipts.Domain/obj/Release/net9.0/Receipts.Domain.dll
+/workspace/src/Services/Receipts/Receipts.Domain/obj/Release/net9.0/refint/Receipts.Domain.dll
+/workspace/src/Services/Receipts/Receipts.Domain/obj/Release/net9.0/Receipts.Domain.pdb
+/workspace/src/Services/Receipts/Receipts.Domain/obj/Release/net9.0/ref/Receipts.Domain.dll

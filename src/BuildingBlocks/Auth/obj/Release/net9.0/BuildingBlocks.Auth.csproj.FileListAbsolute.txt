@@ -1,0 +1,13 @@
+/workspace/src/BuildingBlocks/Auth/obj/Release/net9.0/BuildingBlocks.Auth.csproj.AssemblyReference.cache
+/workspace/src/BuildingBlocks/Auth/obj/Release/net9.0/BuildingBlocks.Auth.GeneratedMSBuildEditorConfig.editorconfig
+/workspace/src/BuildingBlocks/Auth/obj/Release/net9.0/BuildingBlocks.Auth.AssemblyInfoInputs.cache
+/workspace/src/BuildingBlocks/Auth/obj/Release/net9.0/BuildingBlocks.Auth.AssemblyInfo.cs
+/workspace/src/BuildingBlocks/Auth/obj/Release/net9.0/BuildingBlocks.Auth.csproj.CoreCompileInputs.cache
+/workspace/src/BuildingBlocks/Auth/obj/Release/net9.0/BuildingBlocks.Auth.sourcelink.json
+/workspace/src/BuildingBlocks/Auth/bin/Release/net9.0/BuildingBlocks.Auth.deps.json
+/workspace/src/BuildingBlocks/Auth/bin/Release/net9.0/BuildingBlocks.Auth.dll
+/workspace/src/BuildingBlocks/Auth/bin/Release/net9.0/BuildingBlocks.Auth.pdb
+/workspace/src/BuildingBlocks/Auth/obj/Release/net9.0/BuildingBlocks.Auth.dll
+/workspace/src/BuildingBlocks/Auth/obj/Release/net9.0/refint/BuildingBlocks.Auth.dll
+/workspace/src/BuildingBlocks/Auth/obj/Release/net9.0/BuildingBlocks.Auth.pdb
+/workspace/src/BuildingBlocks/Auth/obj/Release/net9.0/ref/BuildingBlocks.Auth.dll

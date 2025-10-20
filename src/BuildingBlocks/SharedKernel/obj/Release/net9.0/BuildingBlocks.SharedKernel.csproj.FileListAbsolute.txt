@@ -1,0 +1,12 @@
+/workspace/src/BuildingBlocks/SharedKernel/bin/Release/net9.0/BuildingBlocks.SharedKernel.deps.json
+/workspace/src/BuildingBlocks/SharedKernel/bin/Release/net9.0/BuildingBlocks.SharedKernel.dll
+/workspace/src/BuildingBlocks/SharedKernel/bin/Release/net9.0/BuildingBlocks.SharedKernel.pdb
+/workspace/src/BuildingBlocks/SharedKernel/obj/Release/net9.0/BuildingBlocks.SharedKernel.GeneratedMSBuildEditorConfig.editorconfig
+/workspace/src/BuildingBlocks/SharedKernel/obj/Release/net9.0/BuildingBlocks.SharedKernel.AssemblyInfoInputs.cache
+/workspace/src/BuildingBlocks/SharedKernel/obj/Release/net9.0/BuildingBlocks.SharedKernel.AssemblyInfo.cs
+/workspace/src/BuildingBlocks/SharedKernel/obj/Release/net9.0/BuildingBlocks.SharedKernel.csproj.CoreCompileInputs.cache
+/workspace/src/BuildingBlocks/SharedKernel/obj/Release/net9.0/BuildingBlocks.SharedKernel.sourcelink.json
+/workspace/src/BuildingBlocks/SharedKernel/obj/Release/net9.0/BuildingBlocks.SharedKernel.dll
+/workspace/src/BuildingBlocks/SharedKernel/obj/Release/net9.0/refint/BuildingBlocks.SharedKernel.dll
+/workspace/src/BuildingBlocks/SharedKernel/obj/Release/net9.0/BuildingBlocks.SharedKernel.pdb
+/workspace/src/BuildingBlocks/SharedKernel/obj/Release/net9.0/ref/BuildingBlocks.SharedKernel.dll
