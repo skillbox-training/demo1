@@ -1,0 +1,12 @@
+/workspace/src/ECom.Domain/bin/Release/net9.0/ECom.Domain.deps.json
+/workspace/src/ECom.Domain/bin/Release/net9.0/ECom.Domain.dll
+/workspace/src/ECom.Domain/bin/Release/net9.0/ECom.Domain.pdb
+/workspace/src/ECom.Domain/obj/Release/net9.0/ECom.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/workspace/src/ECom.Domain/obj/Release/net9.0/ECom.Domain.AssemblyInfoInputs.cache
+/workspace/src/ECom.Domain/obj/Release/net9.0/ECom.Domain.AssemblyInfo.cs
+/workspace/src/ECom.Domain/obj/Release/net9.0/ECom.Domain.csproj.CoreCompileInputs.cache
+/workspace/src/ECom.Domain/obj/Release/net9.0/ECom.Domain.sourcelink.json
+/workspace/src/ECom.Domain/obj/Release/net9.0/ECom.Domain.dll
+/workspace/src/ECom.Domain/obj/Release/net9.0/refint/ECom.Domain.dll
+/workspace/src/ECom.Domain/obj/Release/net9.0/ECom.Domain.pdb
+/workspace/src/ECom.Domain/obj/Release/net9.0/ref/ECom.Domain.dll

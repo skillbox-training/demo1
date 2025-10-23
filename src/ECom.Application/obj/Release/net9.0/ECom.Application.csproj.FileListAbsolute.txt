@@ -1,0 +1,16 @@
+/workspace/src/ECom.Application/obj/Release/net9.0/ECom.Application.csproj.AssemblyReference.cache
+/workspace/src/ECom.Application/obj/Release/net9.0/ECom.Application.GeneratedMSBuildEditorConfig.editorconfig
+/workspace/src/ECom.Application/obj/Release/net9.0/ECom.Application.AssemblyInfoInputs.cache
+/workspace/src/ECom.Application/obj/Release/net9.0/ECom.Application.AssemblyInfo.cs
+/workspace/src/ECom.Application/obj/Release/net9.0/ECom.Application.csproj.CoreCompileInputs.cache
+/workspace/src/ECom.Application/obj/Release/net9.0/ECom.Application.sourcelink.json
+/workspace/src/ECom.Application/bin/Release/net9.0/ECom.Application.deps.json
+/workspace/src/ECom.Application/bin/Release/net9.0/ECom.Application.dll
+/workspace/src/ECom.Application/bin/Release/net9.0/ECom.Application.pdb
+/workspace/src/ECom.Application/bin/Release/net9.0/ECom.Domain.dll
+/workspace/src/ECom.Application/bin/Release/net9.0/ECom.Domain.pdb
+/workspace/src/ECom.Application/obj/Release/net9.0/ECom.App.88E9B89C.Up2Date
+/workspace/src/ECom.Application/obj/Release/net9.0/ECom.Application.dll
+/workspace/src/ECom.Application/obj/Release/net9.0/refint/ECom.Application.dll
+/workspace/src/ECom.Application/obj/Release/net9.0/ECom.Application.pdb
+/workspace/src/ECom.Application/obj/Release/net9.0/ref/ECom.Application.dll
